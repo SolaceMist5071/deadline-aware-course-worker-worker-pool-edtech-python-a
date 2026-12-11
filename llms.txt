@@ -1,0 +1,19 @@
+# deadline-aware-course-worker-worker-pool-edtech-python-a
+
+> Consume course-delivery jobs with bounded concurrency, deadline decisions, and educator reports.
+
+## What this repository proves
+
+User outcome: A focused pattern for deadline-first batches, rate-limited starts, and observable educator outcomes.
+Use case: course-delivery-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.queue.consume`
+
+Infrai capabilities used: queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: `tests/test_queue_worker.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
